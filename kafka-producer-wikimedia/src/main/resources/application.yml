@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: kafka-producer-wikimedia
+  kafka:
+    topic:
+      name: wikimedia-recentChange
+    producer:
+      bootstrap-servers: localhost:9092
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
